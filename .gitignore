@@ -1,0 +1,21 @@
+# macOS system files
+.DS_Store
+**/.DS_Store
+
+# Local history/backups
+.history/
+*-backups/
+*.bak
+
+# KiCad lock files (created when a project is open)
+*.lck
+~*.lck
+
+# KiCad local search caches
+fp-info-cache
+
+# Autosave files
+_autosave-*
+
+# KiCad project local settings (contains workspace states like active layers and window positions)
+*.kicad_prl
