@@ -2,7 +2,7 @@
 .DS_Store
 **/.DS_Store
 
-# Local history/backups
+# Local history and backups
 .history/
 *-backups/
 *.bak
@@ -11,11 +11,17 @@
 *.lck
 ~*.lck
 
-# KiCad local search caches
+# KiCad local search caches & autosaves
 fp-info-cache
-
-# Autosave files
 _autosave-*
 
-# KiCad project local settings (contains workspace states like active layers and window positions)
+# KiCad project local user settings (window positions, active layers, etc.)
 *.kicad_prl
+
+# IDE & temporary test outputs
+.vscode/
+test_schematic.svg/
+
+# Python caches
+__pycache__/
+*.pyc
